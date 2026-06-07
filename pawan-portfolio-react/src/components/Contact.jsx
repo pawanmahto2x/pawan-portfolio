@@ -44,7 +44,7 @@ export default function Contact() {
     <section id="contact" ref={sectionRef} className="relative py-36 px-10 border-t border-[#0F172A]/[0.05] overflow-hidden text-center">
 
       {/* 3D Model — Spiderman positioned subtly on left */}
-      <div className="absolute left-[-10%] bottom-[-10%] w-[40vw] h-[60vh] z-[1] pointer-events-none hidden lg:block opacity-50">
+      <div className="absolute left-[-43%] bottom-[-12%] w-[80vw] h-[80vh] z-[1] pointer-events-none hidden lg:block opacity-50">
         <SketchfabEmbed
           modelId="af1354738611488cac84d52e4fc8177a"
           className="w-full h-full"

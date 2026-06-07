@@ -2,7 +2,6 @@ import { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { SKILLS } from '../data/projects'
-import SketchfabEmbed from './SketchfabEmbed'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -43,13 +42,7 @@ export default function Toolkit() {
   return (
     <section id="toolkit" ref={sectionRef} className="relative py-36 px-10 border-t border-[#0F172A]/[0.05] overflow-hidden">
 
-      {/* 3D Model — Spidey Web Shooter positioned on left side */}
-      <div className="absolute left-[-5%] top-[10%] w-[30vw] h-[50vh] z-[1] pointer-events-none hidden lg:block opacity-60">
-        <SketchfabEmbed
-          modelId="e30b34bb53bb4c7d800a6f9c8189d966"
-          className="w-full h-full"
-        />
-      </div>
+ 
 
       {/* Header */}
       <div className="max-w-[1400px] mx-auto mb-16 relative z-[2]">

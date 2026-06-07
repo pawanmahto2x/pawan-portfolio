@@ -4,7 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { PROJECTS } from '../data/projects'
 import { FiArrowUpRight } from 'react-icons/fi'
 import Modal from './Modal'
-import SketchfabEmbed from './SketchfabEmbed'
+
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -61,14 +61,7 @@ export default function Projects() {
           </h2>
         </div>
 
-        {/* 3D Model — Spider-Gwen positioned on right side */}
-        <div className="absolute right-0 top-[20%] w-[35vw] h-[50vh] z-[1] pointer-events-none hidden lg:block opacity-70">
-          <SketchfabEmbed
-            modelId="d6ef95f4cb5f4f05ab862baaeac3b2ef"
-            className="w-full h-full"
-          />
-        </div>
-
+       
         <div className="max-w-[1400px] mx-auto relative z-[2]">
           {PROJECTS.map((p, i) => (
             <div
